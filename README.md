@@ -45,10 +45,10 @@ design affects player behavior and cognitive load.
 ## Related Analysis and References
 
 - Editorial overview and gameplay analysis on Medium:  
-  👉 **[https://medium.com/@slope-game]**
+  👉 **[What is Slope Game?](https://slope-game.medium.com/what-is-slope-game-a193a626026c)**
 
 - Technical notes and documentation related to this analysis:  
-  👉 **[https://slopegame-2.io]**
+  👉 **[Slope Game](https://slopegame-2.io/)**
 
 ---
 
